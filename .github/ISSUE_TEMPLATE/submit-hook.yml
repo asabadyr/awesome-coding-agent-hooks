@@ -1,0 +1,39 @@
+name: Submit a Hook
+description: Suggest a lifecycle hook project for Awesome Coding Agent Hooks
+title: "[Add]: "
+labels: ["submission"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Safety & Destructive-Command Guards
+        - Anti-Stall, Loop Control & Verification Gates
+        - Secret Hygiene, Audit Trails & Checkpoints
+        - Observability, Telemetry & Live Monitoring
+        - Notifications & Audio Alerts
+        - SDKs, Frameworks & Reference Guides
+    validations:
+      required: true
+  - type: input
+    id: events
+    attributes:
+      label: Hook events & supported harnesses
+      placeholder: "e.g., PreToolUse, Stop · Claude Code, Google Antigravity, Gemini CLI, Cursor"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Concise objective description (1–2 sentences)
+      placeholder: Describe what the hook does without marketing superlatives.
+    validations:
+      required: true
